@@ -1,6 +1,6 @@
 # The Marketing Room
 
-I am Tushar Sapra, a marketing expert with experience across clients and campaigns. I built this skill to bring marketing specialists into one structured planning room, challenge assumptions, check budgets and dependencies, and deliver one actionable plan for the brief.
+I am [Tushar Sapra](https://tusharsapra.com/), a marketing expert with experience across clients and campaigns. I built this skill to bring marketing specialists into one structured planning room, challenge assumptions, check budgets and dependencies, and deliver one actionable plan for the brief. See my other projects on [tusharsapra.com](https://tusharsapra.com/projects/).
 
 An agency war room for any marketing brief, as one skill for Claude Code and Codex.
 
